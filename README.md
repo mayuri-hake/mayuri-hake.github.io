@@ -1,2 +1,2 @@
-# Mayuri.github.io
+# mayuri-hake.github.io
 My Personal Portfolio Website
